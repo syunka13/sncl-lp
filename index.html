@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SncL | 成果に直結するLステップ構築代行サービス</title>
+  <meta name="description" content="Lステップの構築代行ならSncL。面談不要・LINEで見積もり完結。ビジネスモデルに合わせた導線設計と24時間自動化で、顧客体験の最適化とコンバージョン最大化を実現します。">
+  
+  <!-- Google Fonts: Noto Sans JP & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Config Customization -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0b192c',
+              50: '#f4f6f9',
+              100: '#e8ecf3',
+              200: '#c5d0e1',
+              300: '#91a7c5',
+              400: '#587aa5',
+              500: '#385b85',
+              600: '#2a476c',
+              700: '#223856',
+              800: '#112240',
+              900: '#0b192c',
+              950: '#050c16',
+            },
+            teal: {
+              DEFAULT: '#00d2c4',
+              hover: '#00bcae',
+              light: '#e6faf9',
+            },
+            orange: {
+              DEFAULT: '#ff6500',
+              hover: '#e65b00',
+              light: '#fff0e6',
+            }
+          },
+          fontFamily: {
+            sans: ['Noto Sans JP', 'Inter', 'sans-serif'],
+          },
+          animation: {
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'float': 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0b192c; }
+    ::-webkit-scrollbar-thumb { background: #1f2d44; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #00d2c4; }
+  </style>
+</head>
+<body class="bg-navy text-slate-100 font-sans selection:bg-teal selection:text-navy overflow-x-hidden">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-lg bg-navy/80 border-b border-white/5 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center space-x-2">
+        <span class="text-2xl font-black tracking-wider text-white">Snc<span class="text-teal">L</span></span>
+      </a>
+      
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+        <a href="#problems" class="hover:text-teal transition-colors">課題</a>
+        <a href="#services" class="hover:text-teal transition-colors">プラン</a>
+        <a href="#roadmap" class="hover:text-teal transition-colors">見積もりの流れ</a>
+        <a href="#faq" class="hover:text-teal transition-colors">よくある質問</a>
+        <a href="#profile" class="hover:text-teal transition-colors">SncLについて</a>
+      </nav>
+      
+      <div class="hidden sm:block">
+        <a href="#lstep-form" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-orange text-white font-bold text-sm hover:bg-orange-hover shadow-[0_4px_14px_rgba(255,101,0,0.4)] transition-all duration-300 hover:-translate-y-0.5">
+          <i class="fa-solid fa-calculator mr-2"></i>LINEで無料見積もりはこちら
+        </a>
+      </div>
+      
+      <a href="#lstep-form" class="sm:hidden inline-flex items-center justify-center px-4 py-2 rounded-full bg-orange text-white font-bold text-xs hover:bg-orange-hover shadow-lg transition-all duration-300">
+        無料見積もり
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-screen pt-28 pb-16 flex items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-navy-800 via-navy to-navy">
+    <div class="absolute top-1/4 left-1/10 w-96 h-96 bg-teal/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-1/4 right-1/10 w-96 h-96 bg-orange/5 rounded-full blur-[150px] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+          <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-teal text-xs sm:text-sm font-semibold tracking-wide">
+            <span class="flex h-2 w-2 rounded-full bg-teal animate-pulse"></span>
+            <span>面談不要・LINEで24時間見積もり完結</span>
+          </div>
+          
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight sm:leading-none tracking-tight">
+            Lステップで顧客体験を<br class="hidden sm:inline">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal to-teal-light font-black">自動化・最適化</span>する
+          </h1>
+          
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            しつこいセールス面談は一切なし。Lステップ構築のプロ集団「SncL」が、あなたのビジネスモデルに最適化した「自動で売れ続ける仕組み」をオーダーメイドでお見積もりいたします。
+          </p>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-xl mx-auto lg:mx-0 pt-2">
+            <div class="flex items-center space-x-3 p-3.5 rounded-2xl bg-white/5 border border-white/5 hover:border-teal/20 transition-all duration-300">
+              <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-teal/10 flex items-center justify-center text-teal">
+                <i class="fa-solid fa-phone-slash text-lg"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs text-slate-400">Zoom面談なし</p>
+                <p class="text-sm font-bold text-white">テキスト完結</p>
+              </div>
+            </div>
+            
+            <div class="flex items-center space-x-3 p-3.5 rounded-2xl bg-white/5 border border-white/5 hover:border-teal/20 transition-all duration-300">
+              <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-teal/10 flex items-center justify-center text-teal">
+                <i class="fa-solid fa-bolt text-lg"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs text-slate-400">要件定義シート回答後</p>
+                <p class="text-sm font-bold text-white">24時間で見積もり</p>
+              </div>
+            </div>
+            
+            <div class="flex items-center space-x-3 p-3.5 rounded-2xl bg-white/5 border border-white/5 hover:border-teal/20 transition-all duration-300">
+              <div class="flex-shrink-0 w-10 h-10 rounded-xl bg-teal/10 flex items-center justify-center text-teal">
+                <i class="fa-solid fa-shield-halved text-lg"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-xs text-slate-400">強引な勧誘リスクゼロ</p>
+                <p class="text-sm font-bold text-white">完全前払い制で安心</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#lstep-form" class="group relative w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-full bg-orange text-white font-extrabold text-lg hover:bg-orange-hover shadow-[0_8px_30px_rgb(255,101,0,0.5)] transition-all duration-300 hover:-translate-y-1 overflow-hidden">
+              <span class="absolute inset-0 w-full h-full bg-white/10 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-out"></span>
+              <i class="fa-solid fa-file-invoice-dollar mr-3 animate-pulse"></i>
+              アンケートに答えて見積もり依頼
+            </a>
+            <p class="text-xs text-slate-400 text-center sm:text-left">
+              ※対面での押し売りは一切ありません。<br class="sm:hidden">回答完了で即、2大限定特典を配布！
+            </p>
+          </div>
+        </div>
+        
+        <div class="lg:col-span-5 flex justify-center items-center relative">
+          <div class="absolute w-72 h-72 sm:w-80 sm:h-80 bg-teal/20 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
+          
+          <div class="w-full max-w-md sm:max-w-lg lg:max-w-none p-3.5 rounded-3xl bg-white/5 border border-white/10 shadow-2xl backdrop-blur-md animate-float">
+            <div class="flex items-center space-x-1.5 px-3 pb-3 border-b border-white/5">
+              <span class="w-3.5 h-3.5 rounded-full bg-rose-500/80"></span>
+              <span class="w-3.5 h-3.5 rounded-full bg-amber-500/80"></span>
+              <span class="w-3.5 h-3.5 rounded-full bg-emerald-500/80"></span>
+              <span class="text-xs text-slate-500 ml-4 font-mono">lstep-automation-sncl.io</span>
+            </div>
+            <div class="relative overflow-hidden rounded-2xl bg-navy-950 mt-3 aspect-[1.91/1]">
+              <img src="https://placehold.co/1200x628/0b192c/00d2c4?text=SncL+L-Step+System" alt="SncL Lステップ構築イメージ" class="w-full h-full object-cover">
+              <div class="absolute bottom-3 right-3 px-3 py-1 rounded bg-navy/80 backdrop-blur border border-white/10 text-[10px] text-teal font-mono">SYSTEM ACTIVE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section id="problems" class="py-24 bg-navy-800 relative border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <h2 class="text-sm font-bold text-teal tracking-widest uppercase">Are you struggling with LINE?</h2>
+        <p class="text-2xl sm:text-4xl font-extrabold text-white">こんなLステップ運用のお悩み、<br class="sm:hidden">ありませんか？</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-navy/40 border border-white/5 hover:border-rose-500/30 transition-all duration-300 group">
+          <div class="w-12 h-12 rounded-2xl bg-rose-500/10 flex items-center justify-center text-rose-500 mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fa-solid fa-triangle-exclamation text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-4">設定が複雑で挫折した</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">シナリオ設定、タグ分け、カルーセル作成など、機能が多すぎて使いこなせず、結局シンプルな一斉配信しか行えていない。</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-navy/40 border border-white/5 hover:border-rose-500/30 transition-all duration-300 group">
+          <div class="w-12 h-12 rounded-2xl bg-rose-500/10 flex items-center justify-center text-rose-500 mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fa-solid fa-users-slash text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-4">友だちは増えても成約しない</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">広告やSNSから友だち追加はされるものの、アンケートの回収率が低く、その後のステップ配信でも商品販売に繋がらない。</p>
+        </div>
+
+        <div class="p-8 rounded-3xl bg-navy/40 border border-white/5 hover:border-rose-500/30 transition-all duration-300 group">
+          <div class="w-12 h-12 rounded-2xl bg-rose-500/10 flex items-center justify-center text-rose-500 mb-6 group-hover:scale-110 transition-transform duration-300">
+            <i class="fa-solid fa-business-time text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-4">自社向けの設計がわからない</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">他社のマネをしてみても、自社のビジネスモデルにフィットせず、配信コストばかりが膨らんでいる。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Section -->
+  <section id="services" class="py-24 bg-navy relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <h2 class="text-sm font-bold text-teal tracking-widest uppercase">Our Service Plans</h2>
+        <p class="text-2xl sm:text-4xl font-extrabold text-white">要件に合わせた目安構築プラン</p>
+        <p class="text-slate-400 text-sm sm:text-base">LINEアンケートの要件定義をベースに、以下の基準から詳細なお見積もりをテキストでご提示します。</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <!-- Plan 1 -->
+        <div class="flex flex-col p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-teal/20 transition-all duration-300 relative">
+          <div class="mb-6">
+            <h3 class="text-lg font-bold text-slate-300">スタート・部分構築</h3>
+            <p class="text-xs text-slate-400 mt-1">初期設定やワンポイントの修正・挨拶の実装に</p>
+            <div class="mt-4 flex items-baseline"><span class="text-sm font-bold text-teal">完全前払い制</span></div>
+          </div>
+          <div class="border-t border-white/10 my-6"></div>
+          <ul class="space-y-4 text-sm text-slate-300 flex-grow">
+            <li class="flex items-start"><i class="fa-regular fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>アカウント初期設定連携代行</span></li>
+            <li class="flex items-start"><i class="fa-regular fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>基本アンケート構築 (1件)</span></li>
+            <li class="flex items-start"><i class="fa-regular fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>二重送信を防ぐ正確な挨拶メッセージ設計</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="#lstep-form" class="w-full inline-flex items-center justify-center py-3 px-6 rounded-2xl bg-white/5 hover:bg-white/10 text-white font-bold text-sm border border-white/10 transition-all duration-300">この要件で見積もりを依頼する</a>
+          </div>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="flex flex-col p-8 rounded-3xl bg-navy-800 border-2 border-teal hover:border-teal-light shadow-[0_0_30px_rgba(0,210,196,0.15)] transition-all duration-300 relative scale-100 lg:scale-105 z-10">
+          <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 px-4 py-1 rounded-full bg-teal text-navy text-xs font-black tracking-widest uppercase shadow-md">POPULAR</div>
+          <div class="mb-6">
+            <h3 class="text-xl font-bold text-white">プロフェッショナルプラン</h3>
+            <p class="text-xs text-slate-300 mt-1">企画・構成・ライティングまで丸投げのフルサポート</p>
+            <div class="mt-4 flex items-baseline"><span class="text-sm font-bold text-teal">着手金50% / 納品時50%対応</span></div>
+          </div>
+          <div class="border-t border-white/10 my-6"></div>
+          <ul class="space-y-4 text-sm text-slate-200 flex-grow">
+            <li class="flex items-start"><i class="fa-solid fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>成約シナリオ・導線設計 (全体構成)</span></li>
+            <li class="flex items-start"><i class="fa-solid fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>行動心理学に基づいたステップ配信作成 (最大10通)</span></li>
+            <li class="flex items-start"><i class="fa-solid fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>属性分岐アンケート (高度セグメント対応)</span></li>
+            <li class="flex items-start"><i class="fa-solid fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>タブ遷移リッチメニュー制作</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="#lstep-form" class="w-full inline-flex items-center justify-center py-3 px-6 rounded-2xl bg-orange hover:bg-orange-hover text-white font-extrabold text-sm shadow-[0_4px_15px_rgba(255,101,0,0.3)] transition-all duration-300">この要件で見積もりを依頼する</a>
+          </div>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="flex flex-col p-8 rounded-3xl bg-white/5 border border-white/5 hover:border-teal/20 transition-all duration-300 relative">
+          <div class="mb-6">
+            <h3 class="text-lg font-bold text-slate-300">システム連携カスタマイズ</h3>
+            <p class="text-xs text-slate-400 mt-1">高度なAPI連携や独自システムとの紐付けが必要な方に</p>
+            <div class="mt-4 flex items-baseline"><span class="text-sm font-bold text-teal">要件定義の上お見積もり</span></div>
+          </div>
+          <div class="border-t border-white/10 my-6"></div>
+          <ul class="space-y-4 text-sm text-slate-300 flex-grow">
+            <li class="flex items-start"><i class="fa-regular fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>外部ツール連携 (Googleスプレッド等)</span></li>
+            <li class="flex items-start"><i class="fa-regular fa-circle-check text-teal mt-1 mr-3 flex-shrink-0"></i><span>独自デザインWebビュー・予約ロジック構築</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="#lstep-form" class="w-full inline-flex items-center justify-center py-3 px-6 rounded-2xl bg-white/5 hover:bg-white/10 text-white font-bold text-sm border border-white/10 transition-all duration-300">この要件で見積もりを依頼する</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roadmap Section -->
+  <section id="roadmap" class="py-24 bg-navy-800 relative border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto space-y-4 mb-20">
+        <h2 class="text-sm font-bold text-teal tracking-widest uppercase">Building Roadmap</h2>
+        <p class="text-2xl sm:text-4xl font-extrabold text-white">LINE完結・見積もりから納品までの4ステップ</p>
+      </div>
+
+      <div class="relative max-w-4xl mx-auto">
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-teal via-teal-hover to-navy-800 transform -translate-x-1/2 z-0"></div>
+        
+        <!-- Step 1 -->
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-12 md:mb-16">
+          <div class="w-full md:w-[45%] text-center md:text-right mb-4 md:mb-0">
+            <span class="inline-block text-teal font-mono text-xl font-bold tracking-widest">STEP 01</span>
+            <h3 class="text-xl font-bold text-white mt-1">要件定義アンケートへの回答</h3>
+            <p class="text-slate-400 text-sm mt-2 max-w-sm mx-auto md:ml-auto md:mr-0 leading-relaxed">最下部のリンクから1分で終わる質問に答えるだけ。あなたのビジネスモデルと必要な機能を自動であぶり出します。</p>
+          </div>
+          <div class="w-12 h-12 rounded-full bg-navy border-2 border-teal flex items-center justify-center text-teal font-extrabold shadow-lg z-10"><i class="fa-solid fa-list-check"></i></div>
+          <div class="w-full md:w-[45%] hidden md:block"></div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-12 md:mb-16">
+          <div class="w-full md:w-[45%] hidden md:block"></div>
+          <div class="w-12 h-12 rounded-full bg-navy border-2 border-teal flex items-center justify-center text-teal font-extrabold shadow-lg z-10"><i class="fa-solid fa-file-pdf"></i></div>
+          <div class="w-full md:w-[45%] text-center md:text-left mb-4 md:mb-0">
+            <span class="inline-block text-teal font-mono text-xl font-bold tracking-widest">STEP 02</span>
+            <h3 class="text-xl font-bold text-white mt-1">24時間以内に見積もり＆構成案送付</h3>
+            <p class="text-slate-400 text-sm mt-2 max-w-sm mx-auto md:mr-auto md:ml-0 leading-relaxed">無駄なZoom面談は一切行いません。いただいた要件を元に、確定見積もりと大まかな構成プランをLINEチャットへ直接お届けします。</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between mb-12 md:mb-16">
+          <div class="w-full md:w-[45%] text-center md:text-right mb-4 md:mb-0">
+            <span class="inline-block text-teal font-mono text-xl font-bold tracking-widest">STEP 03</span>
+            <h3 class="text-xl font-bold text-white mt-1">オンライン決済＆構築スタート</h3>
+            <p class="text-slate-400 text-sm mt-2 max-w-sm mx-auto md:ml-auto md:mr-0 leading-relaxed">ご提示した内容でよろしければ、決済リンク（Stripeによるクレカ決済、または銀行振込）よりご入金。確認後、即座に構築へと移行します。（安心の完全前払い、または着手金制）</p>
+          </div>
+          <div class="w-12 h-12 rounded-full bg-navy border-2 border-teal flex items-center justify-center text-teal font-extrabold shadow-lg z-10"><i class="fa-solid fa-credit-card"></i></div>
+          <div class="w-full md:w-[45%] hidden md:block"></div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between">
+          <div class="w-full md:w-[45%] hidden md:block"></div>
+          <div class="w-12 h-12 rounded-full bg-navy border-2 border-teal flex items-center justify-center text-teal font-extrabold shadow-lg z-10"><i class="fa-solid fa-check-double"></i></div>
+          <div class="w-full md:w-[45%] text-center md:text-left mb-4 md:mb-0">
+            <span class="inline-block text-teal font-mono text-xl font-bold tracking-widest">STEP 04</span>
+            <h3 class="text-xl font-bold text-white mt-1">実機テストの実施＆納品引き渡し</h3>
+            <p class="text-slate-400 text-sm mt-2 max-w-sm mx-auto md:mr-auto md:ml-0 leading-relaxed">実装完了後、徹底的なシナリオ挙動テストを行い不具合を排除した上で、お客様のアカウントへシステムを引き渡します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-24 bg-navy relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center space-y-4 mb-16">
+        <h2 class="text-sm font-bold text-teal tracking-widest uppercase">Frequently Asked Questions</h2>
+        <p class="text-2xl sm:text-4xl font-extrabold text-white">よくあるご質問</p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="border border-white/10 rounded-2xl bg-navy-800/50 overflow-hidden transition-all duration-300">
+          <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-bold text-white hover:bg-white/5 focus:outline-none">
+            <span class="text-base md:text-lg pr-4 flex items-start"><span class="text-teal font-mono mr-3 text-lg">Q.</span>本当にZoomなどの面談なしで見積もりが出るのですか？</span>
+            <span class="faq-icon-wrapper text-teal transition-transform duration-300 flex-shrink-0"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="p-6 border-t border-white/5 text-slate-300 text-sm bg-navy-950/20">はい、不要です。ご回答いただく要件定義アンケートの中に、必要な機能やボリュームを算出する項目がすべて網羅されているため、テキストだけで正確なお見積もりと構成案のご提示が可能です。</div>
+          </div>
+        </div>
+
+        <div class="border border-white/10 rounded-2xl bg-navy-800/50 overflow-hidden transition-all duration-300">
+          <button class="faq-trigger w-full flex items-center justify-between p-5 text-left font-bold text-white hover:bg-white/5 focus:outline-none">
+            <span class="text-base md:text-lg pr-4 flex items-start"><span class="text-teal font-mono mr-3 text-lg">Q.</span>支払いタイミングと決済方法はどうなっていますか？</span>
+            <span class="faq-icon-wrapper text-teal transition-transform duration-300 flex-shrink-0"><i class="fa-solid fa-chevron-down"></i></span>
+          </button>
+          <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+            <div class="p-6 border-t border-white/5 text-slate-300 text-sm bg-navy-950/20">トラブル防止のため、基本は「完全前払い制」、または金額規模に応じて「着手金50%・納品時50%」のいずれかでお願いしております。決済方法はクレジットカード（Stripe）または銀行振込がご利用いただけます。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile Section -->
+  <section id="profile" class="py-24 bg-navy-800 relative border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative max-w-sm w-full p-4 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md shadow-xl">
+            <div class="overflow-hidden rounded-2xl bg-navy-900 aspect-[1.91/1]">
+              <img src="https://placehold.co/1200x628/0b192c/00d2c4?text=SncL+Expert+Team" alt="SncL Lステップ構築スペシャリストチーム" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="text-lg font-bold text-white">SncL 構築チーム</h4>
+              <p class="text-xs text-teal font-semibold mt-1">L-Step Certified Engineers</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <h2 class="text-sm font-bold text-teal tracking-widest uppercase">About SncL</h2>
+          <p class="text-2xl sm:text-4xl font-extrabold text-white">単なる設定代行ではありません。<br class="hidden sm:inline">ビジネスの成果にコミットする構築専門チーム「SncL」</p>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">私たちの最大の強みは、Lステップの設定そのものではなく、<b>「マーケティング視点に基づいた導線設計」</b>です。対面での無駄な時間を徹底的に削り、テキストとシステムだけで最高率の自動化を体現します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer CTA -->
+  <section id="lstep-form" class="py-24 relative overflow-hidden bg-[radial-gradient(ellipse_at_bottom,_var(--tw-gradient-stops))] from-navy-800 via-navy to-navy">
+    <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-[600px] h-[600px] bg-orange/5 rounded-full blur-[180px] pointer-events-none -z-10"></div>
+    
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="p-8 sm:p-16 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-xl shadow-2xl text-center space-y-8">
+        <div class="w-16 h-16 rounded-full bg-orange/10 flex items-center justify-center text-orange mx-auto animate-pulse">
+          <i class="fa-solid fa-gift text-3xl"></i>
+        </div>
+        
+        <div class="space-y-4">
+          <span class="inline-block px-3 py-1 rounded bg-orange/20 text-orange text-xs sm:text-sm font-bold tracking-wide">期間限定アンケート回答特典付き！</span>
+          <h2 class="text-2xl sm:text-4xl font-black text-white leading-snug">1分で終わるアンケートに回答して<br>特典付きの無料見積もりを依頼する</h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">対面面談・強引な売り込みは一切ありません。以下のフォームより必要要件をタップするだけで、24時間以内にLINE宛てに見積もりをお送りします。</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto text-left py-4">
+          <div class="flex items-center space-x-3 text-slate-200">
+            <span class="text-teal font-extrabold text-lg"><i class="fa-solid fa-circle-check"></i></span>
+            <span class="text-sm font-bold">特典: Lステップ導入チェックシート（スプシ）</span>
+          </div>
+          <div class="flex items-center space-x-3 text-slate-200">
+            <span class="text-teal font-extrabold text-lg"><i class="fa-solid fa-circle-check"></i></span>
+            <span class="text-sm font-bold">特典: 業種別・王道自動化モデル構成案（PDF）</span>
+          </div>
+        </div>
+
+        <div class="pt-4 max-w-md mx-auto">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbOCBvQDOGDxSq08YxQK4ww8tAoVY7PI8TYOSMh_2O8VLGUw/viewform?usp=pp_url&amp;entry.1322113387=[id]" target="_blank" rel="noopener noreferrer" class="group relative w-full inline-flex items-center justify-center px-8 py-5 rounded-2xl bg-orange text-white font-black text-lg sm:text-xl hover:bg-orange-hover shadow-[0_10px_35px_rgba(255,101,0,0.6)] transition-all duration-300 hover:-translate-y-1 overflow-hidden">
+            <span class="absolute inset-0 w-full h-full bg-white/20 transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-out"></span>
+            <span class="flex flex-col items-center">
+              <span class="text-xs text-orange-light font-bold mb-0.5 tracking-wide">面談不要・LINEで完結</span>
+              <span class="flex items-center">アンケートに答えて見積もりを貰う<i class="fa-solid fa-chevron-right ml-2 text-base transition-transform duration-300 group-hover:translate-x-1"></i></span>
+            </span>
+          </a>
+          <p class="text-xs text-slate-400 mt-4"><i class="fa-regular fa-clock mr-1"></i> フォーム送信完了後、LINE宛てに自動で2大特典が即座に届きます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 py-12 border-t border-white/5 text-slate-500 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left space-y-2">
+          <p class="text-lg font-black text-white">Snc<span class="text-teal">L</span></p>
+          <p class="mt-4">&copy; 2026 SncL. All Rights Reserved.</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 text-slate-400">
+          <a href="#" class="hover:text-teal transition-colors">特定商取引法に基づく表記</a>
+          <a href="#" class="hover:text-teal transition-colors">プライバシーポリシー</a>
+          <a href="#" class="hover:text-teal transition-colors">利用規約</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAQ Accordion JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+          const parent = trigger.parentElement;
+          const content = parent.querySelector('.faq-content');
+          const iconWrapper = trigger.querySelector('.faq-icon-wrapper');
+          const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+          document.querySelectorAll('.faq-content').forEach(item => item.style.maxHeight = '0px');
+          document.querySelectorAll('.faq-icon-wrapper').forEach(icon => icon.style.transform = 'rotate(0deg)');
+
+          if (!isOpen) {
+            content.style.maxHeight = content.scrollHeight + 'px';
+            iconWrapper.style.transform = 'rotate(180deg)';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
